@@ -55,11 +55,11 @@ export default function Testimonials() {
           viewport={{ once: true }}
           className="text-center"
         >
-          <span className="text-[#1a6b4a] text-lg font-semibold rounded-full border border-[#1a6b4a]/20 bg-[#e7f0eb] px-5 py-2">
+          <span className="text-[#1a6b4a] text-sm font-semibold rounded-full border border-[#1a6b4a]/20 bg-[#e7f0eb] px-5 py-2">
             Testimonial
           </span>
 
-          <h2 className="mt-6 font-heading text-5xl font-bold text-[#124733]">
+          <h2 className="mt-6 font-heading text-4xl lg:text-5xl font-bold text-[#124733]">
             What Patients Say About Us.
           </h2>
 

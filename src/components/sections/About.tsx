@@ -8,7 +8,7 @@ import clinic from "../../assets/Skin-Hair-Clinic-Sign-Board..jpg";
 export default function About() {
   return (
     <section id="about" className="py-12 bg-white">
-      <div className="container-custom grid lg:grid-cols-2 gap-20 items-center">
+      <div className="container-custom grid lg:grid-cols-2 lg:gap-20 items-center">
         {/* LEFT */}
         <motion.div
           initial={{ opacity: 0, x: -40 }}

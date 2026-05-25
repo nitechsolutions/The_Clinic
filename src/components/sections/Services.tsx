@@ -58,7 +58,7 @@ export default function Services() {
             Our Services
           </div>
 
-          <h2 className="mt-6 font-heading text-5xl font-bold text-[#124733]">
+          <h2 className="mt-6 font-heading text-4xl lg:text-5xl font-bold text-[#124733]">
             Complete Healthcare Under One Roof
           </h2>
 

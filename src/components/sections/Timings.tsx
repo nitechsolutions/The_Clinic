@@ -5,31 +5,31 @@ import { motion } from "framer-motion";
 const opdSchedule = [
   {
     day: "Monday",
-    time: "9AM – 2PM, 5 – 9PM",
+    time: "11AM – 2PM, 6 – 9PM",
   },
   {
     day: "Tuesday",
-    time: "9AM – 2PM, 5 – 9PM",
+    time: "11AM – 2PM, 6 – 9PM",
   },
   {
     day: "Wednesday",
-    time: "9AM – 2PM, 5 – 9PM",
+    time: "11AM – 2PM, 6 – 9PM",
   },
   {
     day: "Thursday",
-    time: "9AM – 2PM, 5 – 9PM",
+    time: "11AM – 2PM, 6 – 9PM",
   },
   {
     day: "Friday",
-    time: "9AM – 2PM, 5 – 9PM",
+    time: "11AM – 2PM, 6 – 9PM",
   },
   {
     day: "Saturday",
-    time: "9AM – 2PM, 5 – 9PM",
+    time: "11AM – 2PM, 6 – 9PM",
   },
   {
     day: "Sunday",
-    time: "Closed (Emergency: Call)",
+    time: "11AM – 2PM, (Emergency: Call)",
     muted: true,
   },
 ];

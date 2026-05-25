@@ -71,12 +71,12 @@ export default function Pharmacy() {
           </div>
 
           {/* Heading */}
-          <h2 className="mt-7 font-heading text-5xl font-bold leading-tight">
+          <h2 className="mt-7 font-heading text-4xl lg:text-5xl font-bold leading-tight">
             Satya Medico
           </h2>
 
           {/* Description */}
-          <p className="mt-6 max-w-xl text-lg leading-9 text-white/85">
+          <p className="mt-6 max-w-xl  lg:text-lg leading-9 text-white/85">
             Satya Medico is our in-house pharmacy attached to Satya Clinic,
             ensuring that patients can access prescribed medicines immediately —
             conveniently, affordably, and without delays.

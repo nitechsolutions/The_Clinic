@@ -43,18 +43,18 @@ export default function Appointment() {
           >
             {/* Badge */}
             <div className="inline-flex rounded-full border border-[#1a6b4a]/20 bg-[#e7f0eb] px-5 py-2">
-              <span className="text-sm font-semibold uppercase tracking-wide text-[#1a6b4a]">
+              <span className="text-sm font-semibold tracking-wide text-[#1a6b4a]">
                 Get In Touch
               </span>
             </div>
 
             {/* Heading */}
-            <h2 className="mt-7 font-heading text-5xl font-bold leading-tight text-[#124733]">
+            <h2 className="mt-7 font-heading text-4xl lg:text-5xl font-bold leading-tight text-[#124733]">
               Book Your Appointment
             </h2>
 
             {/* Description */}
-            <p className="mt-6 max-w-xl text-lg leading-9 text-gray-600">
+            <p className="mt-6 max-w-xl lg:text-lg leading-9 text-gray-600">
               Schedule a consultation with Dr. Gajendra Sahu or inquire
               about our pathology and pharmacy services. We respond
               promptly to all appointment requests.
@@ -73,7 +73,7 @@ export default function Appointment() {
                     Phone / WhatsApp
                   </p>
 
-                  <h3 className="mt-1 text-2xl font-semibold text-[#111827]">
+                  <h3 className="mt-1 text-lg lg:text-2xl font-semibold text-[#111827]">
                     +91 79999 99999
                   </h3>
                 </div>
@@ -90,7 +90,7 @@ export default function Appointment() {
                     Address
                   </p>
 
-                  <h3 className="mt-1 text-xl font-medium leading-8 text-[#111827]">
+                  <h3 className="mt-1 text-lg lg:text-xl font-medium leading-8 text-[#111827]">
                     Satya Clinic, Near Main Road, Your City,
                     Madhya Pradesh
                   </h3>
@@ -108,7 +108,7 @@ export default function Appointment() {
                     Doctor
                   </p>
 
-                  <h3 className="mt-1 text-xl font-medium text-[#111827]">
+                  <h3 className="mt-1 text-lg lg:text-xl font-medium text-[#111827]">
                     Dr. Gajendra Sahu — BAMS, MBBS, MD
                   </h3>
                 </div>
@@ -125,8 +125,8 @@ export default function Appointment() {
                     OPD Timings
                   </p>
 
-                  <h3 className="mt-1 text-xl font-medium text-[#111827]">
-                    Mon–Sat: 9–2 PM & 5–9 PM
+                  <h3 className="mt-1 text-lg lg:text-xl font-medium text-[#111827]">
+                    Mon–Sat: 11AM–2 PM & 6–9 PM
                   </h3>
                 </div>
               </div>
@@ -143,7 +143,7 @@ export default function Appointment() {
             className="rounded-[32px] border border-[#dbe7df] bg-[#f8f9f7] p-8 shadow-sm lg:p-10"
           >
             {/* Title */}
-            <h3 className="font-heading text-4xl font-bold text-[#124733]">
+            <h3 className="font-heading text-3xl lg:text-4xl font-bold text-[#124733]">
               Request an Appointment
             </h3>
 

@@ -87,12 +87,12 @@ export default function Pathology() {
           </div>
 
           {/* Heading */}
-          <h2 className="mt-7 font-heading text-5xl font-bold leading-tight text-[#124733]">
+          <h2 className="mt-7 font-heading text-4xl lg:text-5xl font-bold leading-tight text-[#124733]">
             Pathology Services
           </h2>
 
           {/* Description */}
-          <p className="mt-6 text-lg leading-9 text-gray-600">
+          <p className="mt-6 lg:text-lg leading-9 text-gray-600">
             Accurate and affordable lab tests with fast turnaround time.
             Blood samples collected at clinic with report delivery on the
             same day or next morning.

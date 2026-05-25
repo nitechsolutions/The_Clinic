@@ -44,7 +44,7 @@ export default function Team() {
             Our Team
           </div>
 
-          <h2 className="mt-6 font-heading text-5xl font-bold text-[#124733]">
+          <h2 className="mt-6 font-heading text-4xl lg:text-5xl font-bold text-[#124733]">
             Dedicated Healthcare Professionals
           </h2>
 

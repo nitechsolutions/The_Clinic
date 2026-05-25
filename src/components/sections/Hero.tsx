@@ -82,7 +82,7 @@ export default function Hero() {
           initial={{ opacity: 0, scale: 0.92 }}
           whileInView={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.7 }}
-          className="relative flex justify-center items-center"
+          className="relative flex justify-center items-center mt-8"
         >
           <div className="relative w-full max-w-[720px] lg:min-h-[620px] h-[520px] overflow-hidden">
             {/* GRADIENT GLOW */}
